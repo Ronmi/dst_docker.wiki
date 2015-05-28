@@ -1,3 +1,3 @@
 Welcome to the dst_docker wiki!
 
-Please read [FAQ] before submit an issue.
+Please read [FAQ](https://github.com/Ronmi/dst_docker/wiki/FAQ) before submit an issue.
