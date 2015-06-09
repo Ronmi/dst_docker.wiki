@@ -7,10 +7,8 @@ But there's only one copy of `dedicated_server_mods_setup.lua`.
 So you have to control what you want in `modoverrides.lua`, which should be put at the same place of `settings.ini`
 
 ## How to add new mods in current world?
-I'm still working on easier process to add mods.
-Right now, you must recreate your base system image to add new mods:
-- edit `dst/dedicated_server_mods_setup.lua`
-- use `dst.sh remove folder_name` to remove every docker container you created.
-- run `docker rmi dstserver` to remove system image
-- run `build-dstserver.sh` to recreate system image
-- use `dst.sh` to create and start game servers
+After ver 0.3, it's possible to install mod without rebuild base image.
+
+Just put the `dedicated_server_mods_setup.lua` file together with `settings.ini` and restart your server, everything is done!
+
+For user using older version, see [[Migrate_From_0.2_to_0.3]]
