@@ -2,9 +2,7 @@
 Yes you certainly can! Just create sub-folders in `servers` folder, put essential files (like `settings.ini`) in it, and do the create/start job with `dst.sh`.
 
 ## Can I provide different mods to different world?
-Sure!
-But there's only one copy of `dedicated_server_mods_setup.lua`.
-So you have to control what you want in `modoverrides.lua`, which should be put at the same place of `settings.ini`
+Sure! See below!
 
 ## How to add new mods in current world?
 After ver 0.3, it's possible to install mod without rebuild base image.
